@@ -18,9 +18,9 @@
         "willdurand/geocoder": "^4.6|^5.0"
     },
     "require-dev": {
-        "friendsofphp/php-cs-fixer": "^3.9",
-        "geocoder-php/provider-integration-tests": "^1.6.4",
-        "guzzlehttp/guzzle": "^7.9",
+        "friendsofphp/php-cs-fixer": "^3.95",
+        "geocoder-php/provider-integration-tests": "dev-master#ae43f6e5288c34d72d82849c439d055c4f25b15b",
+        "guzzlehttp/guzzle": "^8.8",
         "phpunit/phpunit": "^9.0"
     },
     "provide": {
